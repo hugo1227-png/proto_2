@@ -1,0 +1,8 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GUNDUA – Teste Google Maps</title><style>body{margin:16px;font:16px system-ui}#map{height:55vh;min-height:280px;width:100%;background:#eee}pre{white-space:pre-wrap}</style><script src="maps-readiness.js"></script><script src="maps-config.js"></script><script src="gundua-direct-map.js"></script></head><body><h2>Teste Google Maps (sem Flutter)</h2><p>O mapa deve mostrar Lisboa. Este teste usa a mesma chave e domínio da aplicação.</p><pre id="status">A carregar…</pre><div id="map"></div><script>
+let created=false, message='A aguardar bibliotecas';
+setInterval(()=>{
+  const status=window.gunduaMapsStatus();
+  document.getElementById('status').textContent=JSON.stringify({...status,map:message,origin:location.origin},null,2);
+  if(!created&&status.ready){created=true;message='A criar mapa';window.gunduaDirectMapCreate(document.getElementById('map'),38.7223,-9.1393,13,false,JSON.stringify([{id:'lisboa',lat:38.7223,lng:-9.1393,title:'Lisboa',color:'#A63F30'}]),()=>{message='Mapa inicializado';},()=>{},()=>{},error=>{message=error;});}
+},500);
+</script></body></html>

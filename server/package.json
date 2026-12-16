@@ -1,0 +1,32 @@
+{
+  "name": "gundua-rest-mysql",
+  "version": "1.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "GUNDUA university alpha: Node.js REST API + MySQL 8",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --env-file=.env --watch src/server.js",
+    "seed": "node --env-file=.env src/seed.js",
+    "test": "node --test test/*.test.js",
+    "check:google": "node --env-file=.env scripts/check_google_places.mjs",
+    "smoke:db": "node --env-file=.env scripts/smoke_real_db.mjs",
+    "smoke:social": "node --env-file=.env scripts/smoke_social.mjs",
+    "seed:demo": "node --env-file=.env scripts/seed_demo.mjs",
+    "migrate:community": "node --env-file=.env scripts/migrate_community.mjs",
+    "migrate:friends": "node --env-file=.env scripts/migrate_friends.mjs",
+    "smoke:friends": "node --env-file=.env scripts/smoke_friends.mjs",
+    "migrate:personalization": "node --env-file=.env scripts/migrate_personalization.mjs",
+    "migrate:social-quality": "node --env-file=.env scripts/migrate_social_quality.mjs",
+    "migrate:performance": "node --env-file=.env scripts/migrate_performance.mjs",
+    "smoke:performance": "node --env-file=.env scripts/smoke_performance.mjs",
+    "migrate:reliability": "node --env-file=.env scripts/migrate_reliability.mjs",
+    "check:schema": "node --env-file=.env scripts/check_schema.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.24.6"
+  }
+}
