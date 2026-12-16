@@ -77,4 +77,3 @@ Consulta `PERSONALIZACAO_PUSH.md`. Executa `npm run migrate:personalization` ant
 
 ## Performance e validação final
 
-Consulta [PERFORMANCE_VALIDACAO.md](PERFORMANCE_VALIDACAO.md) para a migração `npm run migrate:performance`, a validação Flutter e os testes em dispositivos.
